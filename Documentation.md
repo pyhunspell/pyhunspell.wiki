@@ -15,6 +15,21 @@
         int : 0 if success, hunspell program error code else.
   
 
+    add_dic(dpath)
+        Load an extra dictionary to the current instance.
+        The  extra dictionaries use the affix file of the allocated Hunspell object.
+        Maximal number of the extra dictionaries is limited in the Hunspell source code to 20.
+        
+        Parameters
+        ----------
+        dpath : string
+            Path to the .dic to add.
+        
+        Returns
+        -------
+        int : hunspell program error code.
+
+
     add_with_affix(word, example)
         Adds the given word with affix flags of the example (a dictionary word) into the runtime dictionary.
         Parameters
